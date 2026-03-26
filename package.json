@@ -1,0 +1,12 @@
+{
+  "name": "decap-cms-github-oauth",
+  "version": "1.0.0",
+  "description": "GitHub OAuth 中间件 for 恩典笔记 Decap CMS",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
